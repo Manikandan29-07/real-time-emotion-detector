@@ -1,0 +1,12 @@
+# Virtual Environment
+
+venv/
+
+# Dependencies
+__pycache__/
+*.pyc
+*.pyo
+
+# Ignore the models as well (optional, but recommended)
+*.h5
+*.xml
